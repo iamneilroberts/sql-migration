@@ -1,0 +1,30 @@
+# Collected data and reports name real servers, logins and databases.
+# Keep them out of the repository.
+*.json
+!03-assessment/sample/assessment_sample.json
+*.csv
+!01-setup/servers.example.csv
+*.xel
+*.xem
+*.trc
+*.html
+*-status.js
+*.vbs
+*.xlsx
+*.log
+Logs/
+Remediation/
+reports/
+
+# Site settings and generated scripts (can hold logins or password hashes)
+ServerSettings.*.psd1
+!ServerSettings.example.psd1
+* - ServerObjects.sql
+* - WithPasswords.sql
+
+# Media and backups
+*.iso
+*.bak
+*.trn
+*.exe
+*.zip

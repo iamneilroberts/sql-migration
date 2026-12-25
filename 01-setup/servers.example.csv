@@ -1,0 +1,4 @@
+ServerName,Environment,InScope,Description
+OLDSQL01,PROD,1,Payroll
+OLDSQL02,PROD,1,Reporting
+OLDSQL03\DEV,DEV,0,Developer sandbox

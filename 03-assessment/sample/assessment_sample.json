@@ -1,0 +1,38 @@
+{
+  "Name": "Made-up sample, not a real server",
+  "StartedOn": "2026-01-15T09:00:00+00:00",
+  "TargetPlatform": "SqlServer2025",
+  "Status": "Completed",
+  "ServerInstances": [
+    {
+      "ServerName": "OLDSQL01",
+      "Status": "Completed",
+      "AssessmentRecommendations": []
+    }
+  ],
+  "Databases": [
+    {
+      "ServerName": "OLDSQL01",
+      "Name": "SalesDB",
+      "Status": "Completed",
+      "SizeMB": 512.0,
+      "CompatibilityLevel": "CompatLevel100",
+      "AssessmentRecommendations": [
+        {
+          "RuleId": "SampleRule.OuterJoin",
+          "Title": "Old-style outer join operators (sample)",
+          "Category": "Compatibility",
+          "Severity": "Error",
+          "ChangeCategory": "BreakingChange",
+          "CompatibilityLevel": "CompatLevel100",
+          "Impact": "The statement fails at compatibility level 100.",
+          "Recommendation": "Rewrite the join with LEFT OUTER JOIN.",
+          "MoreInfo": "",
+          "ImpactedObjects": [
+            { "Name": "dbo.usp_SampleReport", "ObjectType": "StoredProcedure", "ImpactDetail": "Made-up object name." }
+          ]
+        }
+      ]
+    }
+  ]
+}
